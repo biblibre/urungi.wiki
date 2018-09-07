@@ -13,7 +13,7 @@ Verify syntax
 ### Routes 
 
 * FRONT : public/js/webapp
-* BACK  : server/custom/<modules>/routes.js
+* BACK  : server/custom/*/routes.js
 
 ## Localization
 
