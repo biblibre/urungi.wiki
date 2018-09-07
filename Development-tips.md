@@ -1,3 +1,7 @@
+## Code
+
+Verify syntax
+`./node_modules/.bin/eslint .`
 
 ## Debug
 
