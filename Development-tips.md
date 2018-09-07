@@ -1,11 +1,12 @@
 ## Code
 
 Verify syntax
-`./node_modules/.bin/eslint .`
+
+```./node_modules/.bin/eslint .```
 
 ## Debug
 
-`DEBUG=urungi:* npm start`
+```DEBUG=urungi:* npm start```
 
 ## Architecture
 
