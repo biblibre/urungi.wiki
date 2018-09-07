@@ -1,4 +1,4 @@
-# Developpment tips
+# Development tips
 
 ## Debug
 
